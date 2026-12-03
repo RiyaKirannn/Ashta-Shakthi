@@ -1,0 +1,5 @@
+node_modules/
+.next/
+
+# Runtime database (contains submitted personal information)
+data/astha-database.json
