@@ -3,3 +3,6 @@ node_modules/
 
 # Runtime database (contains submitted personal information)
 data/astha-database.json
+.env
+.env.*
+!.env.example
